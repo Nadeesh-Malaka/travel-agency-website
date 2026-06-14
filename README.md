@@ -2,7 +2,8 @@
 
 A modern, responsive static travel agency website built with **HTML5** and **CSS3**. Perfect for travel businesses, tour operators, and vacation rental companies looking to establish an online presence.
 
-![Website Preview](Images/preview.jpg)
+<img width="1347" height="606" alt="image" src="https://github.com/user-attachments/assets/477a132d-e5eb-40ba-adba-d80c0e45446b" />
+
 
 ## Project Structure
 
