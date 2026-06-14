@@ -163,9 +163,8 @@ A: Partially. Add meta tags, structured data, and optimize images for better SEO
 
 For questions, issues, or suggestions:
 
-- **Email:** nadeesh@example.com
-- **GitHub Issues:** [Open an Issue](https://github.com/Nadeesh-Malaka/travel-agency-website/issues)
-- **Website:** [Your Website](https://yourwebsite.com)
+- **Email:** nadeeshmalaka50@gmail.com
+- **Website:** [Your Website]([https://yourwebsite.com](https://nadeesh-malaka.github.io/travel-agency-website/about.html))
 
 ## Future Enhancements
 
@@ -175,10 +174,6 @@ For questions, issues, or suggestions:
 - [ ] Create admin dashboard
 - [ ] Add multi-language support
 - [ ] Implement payment gateway
-
-## License
-
-This project is open source and available for personal and commercial use.
 
 ## License
 
